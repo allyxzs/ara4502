@@ -1,0 +1,33 @@
+{
+ "n": 4502,
+ "name": "Chess Chronicler",
+ "function": "chess chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#79c0ff",
+ "layout": "dial",
+ "port": 45020,
+ "defaults": [
+  24.0,
+  6.0,
+  3.0,
+  6.0
+ ],
+ "result": [
+  18.0,
+  3.0,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (chess study sessions)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M38 96 V62 L58 34 L84 22 L86 44 L70 52 L88 66 V96 Z\" fill=\"none\" stroke=\"#79c0ff\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 96 H96\" stroke=\"#79c0ff\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"74\" cy=\"36\" r=\"4\" fill=\"#79c0ff\"/></svg>"
+}
